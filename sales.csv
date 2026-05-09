@@ -1,0 +1,31 @@
+Invoice ID,Branch,City,Customer type,Gender,Product line,Unit price,Quantity,Tax 5%,Total,Date,Time,Payment,cogs,gross margin percentage,gross income,Rating
+750-67-8428,A,Yangon,Member,Female,Health and beauty,74.69,7,26.1415,548.9715,1/5/2019,13:08,Ewallet,522.83,4.761904762,26.1415,9.1
+226-31-3081,C,Naypyitaw,Normal,Female,Electronic accessories,15.28,5,3.82,80.22,3/8/2019,10:29,Cash,76.4,4.761904762,3.82,9.6
+631-41-3108,A,Yangon,Normal,Male,Home and lifestyle,46.33,7,16.2155,340.5255,3/3/2019,13:23,Credit card,324.31,4.761904762,16.2155,7.4
+123-19-1176,B,Mandalay,Member,Male,Health and beauty,58.22,8,23.288,489.048,1/27/2019,20:33,Ewallet,465.76,4.761904762,23.288,8.4
+373-73-7910,A,Yangon,Normal,Male,Sports and travel,86.31,7,30.2085,634.3785,2/8/2019,10:37,Ewallet,604.17,4.761904762,30.2085,5.3
+699-14-3026,C,Naypyitaw,Normal,Male,Electronic accessories,85.39,7,29.8865,627.6165,3/25/2019,18:30,Ewallet,597.73,4.761904762,29.8865,4.1
+355-53-5943,A,Yangon,Member,Female,Electronic accessories,68.84,6,20.652,433.692,2/25/2019,14:36,Ewallet,413.04,4.761904762,20.652,5.8
+315-22-5665,C,Naypyitaw,Normal,Female,Home and lifestyle,73.56,10,36.78,772.38,2/24/2019,11:38,Ewallet,735.6,4.761904762,36.78,8.0
+665-32-9167,A,Yangon,Member,Female,Health and beauty,36.26,2,3.626,76.146,1/10/2019,17:15,Credit card,72.52,4.761904762,3.626,7.2
+692-92-5582,B,Mandalay,Member,Female,Food and beverages,54.84,3,8.226,172.746,2/20/2019,13:27,Credit card,164.52,4.761904762,8.226,5.9
+351-62-0822,B,Mandalay,Member,Male,Fashion accessories,14.48,4,2.896,60.816,2/18/2019,13:28,Cash,57.92,4.761904762,2.896,4.5
+724-91-4167,C,Naypyitaw,Member,Male,Food and beverages,87.53,6,26.259,551.439,2/10/2019,16:51,Ewallet,525.18,4.761904762,26.259,6.6
+882-92-5043,A,Yangon,Member,Female,Fashion accessories,88.34,7,30.919,649.299,2/20/2019,14:33,Cash,618.38,4.761904762,30.919,5.0
+530-61-8761,B,Mandalay,Normal,Male,Food and beverages,50.08,6,15.024,315.504,2/22/2019,18:11,Cash,300.48,4.761904762,15.024,5.5
+463-28-2014,C,Naypyitaw,Normal,Male,Home and lifestyle,99.05,5,24.7625,519.8125,1/21/2019,14:00,Credit card,495.25,4.761904762,24.7625,4.9
+268-44-7189,A,Yangon,Normal,Female,Sports and travel,36.93,6,11.079,232.659,3/19/2019,11:38,Ewallet,221.58,4.761904762,11.079,9.5
+536-57-4681,B,Mandalay,Normal,Female,Food and beverages,29.0,8,11.6,243.6,3/19/2019,18:43,Ewallet,232.0,4.761904762,11.6,6.9
+443-19-4042,C,Naypyitaw,Normal,Male,Fashion accessories,62.98,6,18.894,396.774,2/14/2019,16:43,Cash,377.88,4.761904762,18.894,6.5
+849-09-3807,A,Yangon,Member,Male,Sports and travel,67.64,3,10.146,213.066,1/14/2019,13:46,Credit card,202.92,4.761904762,10.146,9.3
+670-87-5002,B,Mandalay,Member,Female,Electronic accessories,47.04,10,23.52,494.22,1/22/2019,15:21,Credit card,470.4,4.761904762,23.52,7.3
+738-62-3080,A,Yangon,Normal,Male,Food and beverages,55.67,8,22.268,467.628,1/28/2019,15:22,Cash,445.36,4.761904762,22.268,7.8
+412-56-0718,C,Naypyitaw,Member,Female,Health and beauty,97.38,10,48.69,1022.49,3/13/2019,13:50,Credit card,973.8,4.761904762,48.69,8.2
+419-48-9698,A,Yangon,Normal,Female,Sports and travel,43.27,6,12.981,272.601,2/28/2019,14:45,Ewallet,259.62,4.761904762,12.981,6.1
+616-65-4292,B,Mandalay,Normal,Male,Home and lifestyle,29.59,4,5.918,124.278,3/17/2019,14:49,Credit card,118.36,4.761904762,5.918,7.7
+705-86-4098,C,Naypyitaw,Member,Male,Electronic accessories,37.79,4,7.558,158.718,1/24/2019,11:02,Cash,151.16,4.761904762,7.558,6.2
+330-62-5554,A,Yangon,Member,Male,Food and beverages,88.02,6,26.406,554.526,3/2/2019,11:28,Cash,528.12,4.761904762,26.406,8.7
+583-72-6128,B,Mandalay,Normal,Female,Fashion accessories,54.0,5,13.5,283.5,2/6/2019,15:43,Credit card,270.0,4.761904762,13.5,5.7
+309-79-2994,C,Naypyitaw,Normal,Female,Sports and travel,76.1,8,30.44,639.24,3/24/2019,11:37,Cash,608.8,4.761904762,30.44,7.0
+764-37-5678,A,Yangon,Member,Female,Health and beauty,26.0,7,9.1,191.1,1/15/2019,14:22,Ewallet,182.0,4.761904762,9.1,6.8
+480-87-3140,B,Mandalay,Member,Male,Food and beverages,45.0,9,20.25,425.25,2/16/2019,13:05,Cash,405.0,4.761904762,20.25,7.1
